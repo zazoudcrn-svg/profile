@@ -1,0 +1,101 @@
+.img-smaller {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  object-position: center;
+  margin-top: 10px;
+  transition: box-shadow 0.5s ease;
+}
+
+.img-circle {
+  border-radius: 50%;
+}
+
+img:hover {
+  cursor: pointer;
+  box-shadow: 0px 0px 10px rgba(0, 0, 255, 0.3);
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: whitesmoke;
+  line-height: 1.5;
+  font-size: 16px;
+}
+
+.btn-blue {
+  display: inline-block;
+  background-color: blue;
+  color: white;
+  padding: 10px 20px;
+  margin-bottom: 15px;
+  border-radius: 2px;
+}
+
+h2 {
+  font-family: "Roboto Mono", monospace;
+  font-size: 18px;
+  color: grey;
+}
+
+p {
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a {
+    font-family: "Pixelify Sans", sans-serif;
+    text-decoration: none;
+    transition: all 0.3s ease
+  }
+}
+
+a:hover {
+  cursor: pointer;
+  background-color: darkblue;
+  color: white;
+  border-radius: 5px;
+  padding: 5px;
+}
+
+.container {
+  width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.card {
+  background-color: gainsboro;
+  padding: 30px 30px;
+  margin: 20px 30px;
+  border-radius: 4px;
+}
+
+.list-inline > li {
+  display: inline-block;
+  padding: 0px 20px;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0px;
+}
+
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+}
